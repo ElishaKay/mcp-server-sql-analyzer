@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides SQL analysis, linting, and dialect conversion capabilities using [SQLGlot](https://sqlglot.com/sqlglot.html).
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/j4c0bs-mcp-server-sql-analyzer).
+
 ## Overview
 
 The SQL Analyzer MCP server provides tools for analyzing and working with SQL queries. It helps with:
